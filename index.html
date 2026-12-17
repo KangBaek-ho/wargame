@@ -285,6 +285,7 @@
   <p style="margin-top:14px;color:#9fb3c8;" data-i18n="round_next">잠시 후 새 라운드가 시작됩니다...</p>
 </div>
 
+<script>/* FunGames shared nickname */(function(){var K='fungames_nickname',n='';try{n=new URLSearchParams(location.search).get('nick')||'';}catch(e){}if(!n){try{n=localStorage.getItem(K)||'';}catch(e){}}n=String(n).replace(/[<>&"'`]/g,'').replace(/\s+/g,' ').trim().slice(0,12);window.FG_NICK=n;if(!n)return;try{localStorage.setItem(K,n);}catch(e){}document.addEventListener('DOMContentLoaded',function(){var i=document.getElementById('nicknameInput');if(i)i.value=n;});})();</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.2/dist/peerjs.min.js"></script>
 <script>
